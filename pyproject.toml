@@ -1,0 +1,14 @@
+[project]
+name = "mcp-ai-chat"
+version = "0.1.0"
+description = "An interactive CLI application demonstrating Model Context Protocol (MCP) integration with Claude AI for extensible tool-based interactions"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Your Name"}]
+keywords = ["mcp", "claude", "ai", "cli", "model-context-protocol"]
+dependencies = [
+    "anthropic>=0.51.0",
+    "mcp[cli]>=1.8.0",
+    "prompt-toolkit>=3.0.51",
+    "python-dotenv>=1.1.0",
+]
