@@ -156,6 +156,7 @@ This project is provided as-is for educational and portfolio purposes.
 
 This is a personal exploration project built to understand and demonstrate the Model Context Protocol in action. It serves as a learning resource and portfolio piece for software engineering interviews.
 
+
 ### Implementing MCP Features
 
 To fully implement the MCP features:
@@ -166,3 +167,7 @@ To fully implement the MCP features:
 ### Linting and Typing Check
 
 There are no lint or type checks implemented.
+
+## Course Attribution
+
+This project is based on the **Anthropic Academy Course: "Introduction to MCP"**, which provides comprehensive training on the Model Context Protocol and its integration with Claude AI.
